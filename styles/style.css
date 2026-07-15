@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+
+:root {
+    --cor-primaria: #071E3D;
+    --cor-secundaria: #21E6C1;
+    --cor-terciaria: #278EA5;
+    --cor-hover: #1F4287;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-primaria);
+    color: var(--cor-terciaria);
+}
+
+header {
+    color: var(--cor-terciaria);
+}
+
+span {
+    color: var(--cor-secundaria);
+}
+
+h1 {
+    color: var(--cor-terciaria);
+}
+
+h1 strong {
+    color: var(--cor-secundaria);
+}
+
+p {
+    color: var(--cor-terciaria);
+}
+.texto-principal {
+    font-size: 1.5rem;
+    color: var(--cor-terciaria);
+    font-family: "Montserrat", sans-serif;
+}
+
+.cabecalho {
+    padding: 4% 0% 2% 15%
+}
+
+.cabecalho__menu {
+    display: flex;
+    gap: 5rem;
+}
+
+.cabecalho__menu__link {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-secundaria);
+    text-decoration: none;
+}
+
+
+.apresentacao {
+    padding: 5% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+.apresentacao__conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 50%;
+}
+.apresentacao__conteudo__titulo {
+    font-size: 2.25rem;
+    font-family: "Krona One", sans-serif;
+}
+
+.apresentacao__links {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+
+}
+
+.apresentacao__links__subtitulo{
+    font-family: 'Krona one' , 'Sans-serif';
+    font-weight: 400;
+    font-size: 1.875rem;
+}
+
+.apresentacao__links__navegacao {
+    display:flex;
+    justify-content: center;
+    gap: 1rem;
+    width: 50%;
+    text-align: center;
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+    padding: 1.35rem 0;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    color: var(--cor-terciaria);
+    border: 0.125rem solid var(--cor-secundaria);
+}
+
+.apresentacao__links__link:hover {
+    background-color: var(--cor-hover);
+    transition: 0.3s;
+}
+
+.apresentacao__imagem__imagem {
+    width: 50%;
+}
+
+.rodape {
+    background-color: var(--cor-hover);
+    padding: 1.62rem 0;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.rodape p {
+    color: #000000;
+}
+
+.curriculo {
+    padding: 5% 15% 15% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.curriculo__conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 102.5rem;
+}
+
+.curriculo__conteudo__titulo {
+    font-size: 2.25rem;
+    font-family: "Krona One", sans-serif;
+    color: var(--cor-secundaria);
+}
+
+.curriculo__conteudo__paragrafo {
+    font-size: 1.25rem;
+    color: var(--cor-terciaria);
+    font-family: "Montserrat", sans-serif;
+}
+
+@media (max-width: 1200px) {
+    
+    .cabecalho {
+        padding: 6%;
+        
+    }
+    
+    .cabecalho__menu {
+        justify-content: center;
+    }
+
+    .apresentacao {
+        flex-direction: column-reverse;
+        padding: 5% 5%;
+
+    }
+    .apresentacao__conteudo {
+        width: auto;
+    }
+}
